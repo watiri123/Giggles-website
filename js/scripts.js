@@ -59,11 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     window.addEventListener('scroll', () => {
         if (window.scrollY > 100) {
-            if (lastScrollY < window.scrollY) {
-                navbar.classList.add('navbar--hidden');
-            } else {
-                navbar.classList.remove('navbar--hidden');
-            }
+            navbar.classList.add('navbar--hidden');
         } else {
             navbar.classList.remove('navbar--hidden');
         }
